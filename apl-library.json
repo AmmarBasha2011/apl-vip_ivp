@@ -1,0 +1,20 @@
+{
+  "name": "vip_ivp",
+  "package": "vip_ivp",
+  "version": "1.0.0",
+  "title": "مكتبة vip_ivp — مكتبة vip_ivp للغة APL للغة APL",
+  "description": "مكتبة vip_ivp للغة APL. كلمات عربية للغة APL تلف حزمة vip_ivp.",
+  "entry": "vip_ivp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vip_ivp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vip_ivp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vip_ivp"
+}
