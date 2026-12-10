@@ -3,7 +3,7 @@
  "package": "vip_ivp",
  "version": "1.0.0",
  "title": "مكتبة vip_ivp للغة APL",
- "description": "مكتبة vip_ivp للغة APL. كلمات عربية للغة APL تلف حزمة vip_ivp.",
+ "description": "حلّ المعادلات التفاضلية دون بناء المنظومة بأسماء عربية: المتغيّرات والحلّ.",
  "entry": "vip_ivp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
