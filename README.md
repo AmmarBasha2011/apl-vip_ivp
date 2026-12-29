@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة vip_ivp للغة APL
 
 مكتبة vip_ivp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `vip_ivp`.
